@@ -1,0 +1,13 @@
+customer_id,age,income,city,gender,signup_date,purchased
+1001,25,42000,New York,Female,2024-01-15,Yes
+1002,31,54000,Chicago,Male,2024-02-03,No
+1003,29,,San Francisco,Female,2024-02-18,Yes
+1004,45,76000,Chicago,,2024-03-02,No
+1005,,61000,New York,Male,2024-03-15,Yes
+1006,38,68000,Austin,Female,2024-03-29,No
+1007,27,49000, Boston ,Female,2024-04-05,Yes
+1008,52,82000,Seattle,Male,2024-04-20,No
+1009,41,73000,,Female,2024-05-01,Yes
+1010,33,57000,Austin,Male,2024-05-12,No
+1007,27,49000, Boston ,Female,2024-04-05,Yes
+1011,36,64000,Chicago,Female,2024-05-18,Yes

@@ -1,0 +1,4 @@
+numeric__customer_id,numeric__age,numeric__income,numeric__signup_date_year,numeric__signup_date_month,numeric__signup_date_day,numeric__signup_date_dayofweek,categorical__city_Austin,categorical__city_Boston,categorical__city_Chicago,categorical__city_New York,categorical__city_San Francisco,categorical__gender_Female,categorical__gender_Male
+1.5583874449479593,1.4328433632092814,1.5113781655796352,0.0,1.8225913092242512,-1.3453827131373226,-1.2602520756252087,1.0,0.0,0.0,0.0,0.0,1.0,0.0
+2.2917462425705284,0.6022095294647705,0.6045512662318541,0.0,1.8225913092242512,0.6652991438591156,0.42008402520840293,0.0,0.0,1.0,0.0,0.0,1.0,0.0
+1.1917080461366747,3.2602377974472057,2.4182050649274163,0.0,0.9649012813540153,0.9018499505645788,0.42008402520840293,0.0,0.0,0.0,0.0,0.0,0.0,1.0
